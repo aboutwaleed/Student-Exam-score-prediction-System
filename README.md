@@ -20,19 +20,6 @@ This project predicts a student’s **final exam score** using socio-academic fa
 - **Programming Language:** Python  
 - **Tools & Libraries:** Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, Joblib, Streamlit  
 
----
-
-## 👨‍🎓 Team Members
-
-- **Ali Ahmed Malik (01-134222-022)**  
-- **Waleed Sultan (01-134221-057)**  
-
-**Course:** Introduction to Data Science  
-**Semester:** Fall 2025  
-**University:** Bahria University, Islamabad  
-
----
-
 ## 🎯 Project Features
 
 - ✅ Data loading & preprocessing  
